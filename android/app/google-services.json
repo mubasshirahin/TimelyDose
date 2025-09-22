@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "607070014584",
+    "project_id": "timelydose-ec6d7",
+    "storage_bucket": "timelydose-ec6d7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:607070014584:android:a09f04bd2d2ecbd0d8b18d",
+        "android_client_info": {
+          "package_name": "com.example.medical_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBYQ1906TS3v4WFFH3CswJh1nTeiEW5LQA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
