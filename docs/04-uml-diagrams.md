@@ -314,9 +314,11 @@ stateDiagram-v2
     TakenToday --> Finished: quantity or duration reaches 0
     Active --> Deleted: user taps delete
     TakenToday --> Deleted: user taps delete
-    Finished --> [*]: document deleted, reminder cancelled
-    Deleted --> [*]: document deleted, reminder cancelled
+    Finished --> [*]
+    Deleted --> [*]
 ```
+
+In both end states, the Firestore document is deleted and the reminder is cancelled.
 
 ## 4.11 State machine: daily dose (one medicine, one day)
 
@@ -327,9 +329,11 @@ stateDiagram-v2
     Pending --> Taken: ticked before the reminder
     Reminded --> Taken: user ticks it
     Reminded --> Missed: day ends without a tick
-    Taken --> [*]: dose log saved
-    Missed --> [*]: no log for that day
+    Taken --> [*]
+    Missed --> [*]
 ```
+
+A taken dose leaves a log in `medications_taken`. A missed dose leaves nothing, so the calendar shows no dot for that day.
 
 ## 4.12 State machine: reminder
 
