@@ -1,0 +1,44 @@
+name: 🐞 Bug report
+description: Something isn't working as expected
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for helping improve TimelyDose. Please fill in as much as you can.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options: [Sign up / login, Medicines, Reminders, Mark as taken, Progress calendar, Symptoms, Profile, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Add a medicine with …
+        2. Tick …
+        3. See error
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs actual behaviour
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and Android version
+      placeholder: Pixel 7, Android 14
+  - type: input
+    id: version
+    attributes:
+      label: App build
+      placeholder: 1.0.0 (CI run number, if from an artifact)
+  - type: textarea
+    id: logs
+    attributes:
+      label: Screenshots or logs

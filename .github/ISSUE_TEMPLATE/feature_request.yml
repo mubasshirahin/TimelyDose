@@ -1,0 +1,28 @@
+name: ✨ Feature request
+description: Suggest an idea for TimelyDose
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part of the app?
+      options: [Medicines and reminders, Progress and history, Symptoms, Account, Something new]
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does it solve?
+      placeholder: I take one medicine twice a day, but I can only set one time …
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
